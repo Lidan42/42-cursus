@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   so_long_parsing.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbhujoo <marvin@42.fr>                     +#+  +:+       +#+        */
+/*   By: dbhujoo <dbhujoo@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/06/20 11:02:27 by dbhujoo           #+#    #+#             */
-/*   Updated: 2025/06/26 12:36:45 by dbhujoo          ###   ########.fr       */
+/*   Updated: 2025/10/31 11:48:12 by dbhujoo          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,7 +38,7 @@ void	ft_open(t_data *data)
 	data->mlx = mlx_init();
 	if (data->mlx == NULL)
 	{
-		ft_printf("Error\nMLX failed\n");
+		ft_printf("Error\nMLX f	ailed\n");
 		free_map(data->map);
 		exit(1);
 	}
